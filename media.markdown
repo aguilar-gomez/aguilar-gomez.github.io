@@ -51,7 +51,6 @@ permalink: /media/
   </div>
   </div>
 
-<div class="featured-media-row" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 20px;">
 
 <div class="featured-media-row" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: stretch; margin-top: 20px;">
 
@@ -249,7 +248,7 @@ permalink: /media/
       <div style="color: #1DB954; font-weight: bold;">Escuchar en Spotify</div>
     </a>
   </div>
- </div>
+ </div>**
   
   <ul class="media-links">
     <li><a href="https://www.abc.es/ciencia/descubren-secreto-genetico-haenyeo-mujeres-mar-coreanas-20250502143939-nt_amp.html" target="_blank"><strong>ABC (Español)</strong></a></li>
