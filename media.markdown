@@ -65,7 +65,7 @@ permalink: /media/
   </div>
 
   <!-- Spotify Episode Card -->
-  <div class="media-card" style="flex: 1 1 400px; text-align: center; max-width: 400px; display: flex; flex-direction: column;">
+  <div class="media-card" style="flex: 1 1 300px; text-align: center; max-width: 400px; display: flex; flex-direction: column;">
     <iframe
       src="https://open.spotify.com/embed/episode/2RTzSml5l9MvPB18QwPQen?utm_source=generator"
       width="100%"
