@@ -53,7 +53,10 @@ permalink: /media/
 
 <div class="featured-media-row" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 20px;">
 
-  <div class="media-card" style="flex-basis: 30%; text-align: center; max-width: 200px;">
+<div class="featured-media-row" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: stretch; margin-top: 20px;">
+
+  <!-- UCLA Newsroom card -->
+  <div class="media-card" style="flex: 0 1 200px; text-align: center; max-width: 200px; display: flex; flex-direction: column;">
     <a href="https://newsroom.ucla.edu/stories/connections-coexistence-wallis-annenberg-wildlife-crossing-animals-safer-future?utm_source=12-4-2026-issue&utm_medium=email&utm_campaign=newsroom-weekly-newsletter&utm_content=headline" target="_blank">
       <img src="/figures/media/wildlifecross.png" alt="UCLA Newsroom" style="width: 100%; border-radius: 4px;">
     </a>
@@ -62,29 +65,25 @@ permalink: /media/
   </div>
 
   <!-- Spotify Episode Card -->
-  <div class="media-card" style="flex: 1 1 400px;; text-align: center; max-width: 400px;">
-    <a href="https://open.spotify.com/episode/2RTzSml5l9MvPB18QwPQen?si=670aa234ae7b4b18" target="_blank" rel="noopener">
-      <div style="color: #007acc; font-weight: bold;">Tell Us What You Know</div>
-    </a>
-    <div style="color: grey; font-size: 0.9em;">Four Bruins on the Wallis Annnberg Wildlife Crossing</div>
-    <!-- Embedded Spotify player -->
-    <div style="margin: 10px 0;">
-      <iframe 
-        src="https://open.spotify.com/episode/2RTzSml5l9MvPB18QwPQen?si=670aa234ae7b4b18" 
-        width="100%" 
-        height="232" 
-        frameborder="0" 
-        allowfullscreen="" 
-        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
-        loading="lazy"
-        title="Spotify Episode Embed">
-      </iframe>
+  <div class="media-card" style="flex: 1 1 400px; text-align: center; max-width: 400px; display: flex; flex-direction: column;">
+    <iframe
+      src="https://open.spotify.com/embed/episode/2RTzSml5l9MvPB18QwPQen?utm_source=generator"
+      width="100%"
+      height="152"
+      frameborder="0"
+      allowfullscreen=""
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="lazy"
+      title="Tell Us What You Know: Four Bruins on the Wallis Annenberg Wildlife Crossing"
+      style="border-radius: 12px;">
+    </iframe>
+    <div style="margin-top: 8px;">
+      <a href="https://open.spotify.com/episode/2RTzSml5l9MvPB18QwPQen?si=670aa234ae7b4b18" target="_blank" rel="noopener" style="color: #007acc; font-weight: bold;">Tell Us What You Know</a>
     </div>
-  <a href="https://open.spotify.com/episode/2RTzSml5l9MvPB18QwPQen?si=670aa234ae7b4b18" target="_blank" rel="noopener">
-      <div style="color: #1DB954; font-weight: bold;">Listen on Spotify</div>
-    </a>
+    <div style="color: grey; font-size: 0.9em;">Four Bruins on the Wallis Annenberg Wildlife Crossing</div>
   </div>
- </div>
+
+</div>
 
 
 
