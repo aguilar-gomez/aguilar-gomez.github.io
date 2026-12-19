@@ -65,6 +65,10 @@ permalink: /media/
 
   <!-- Spotify Episode Card -->
   <div class="media-card" style="flex: 1 1 300px; text-align: center; max-width: 400px; display: flex; flex-direction: column;">
+  <div style="margin-top: 8px;">
+      <a href="https://open.spotify.com/episode/2RTzSml5l9MvPB18QwPQen?si=670aa234ae7b4b18" target="_blank" rel="noopener" style="color: #007acc; font-weight: bold;">Tell Us What You Know</a>
+    </div>
+    <div style="color: grey; font-size: 0.9em;">Four Bruins on the Wallis Annenberg Wildlife Crossing</div>
     <iframe
       src="https://open.spotify.com/embed/episode/2RTzSml5l9MvPB18QwPQen?utm_source=generator"
       width="100%"
@@ -76,10 +80,11 @@ permalink: /media/
       title="Tell Us What You Know: Four Bruins on the Wallis Annenberg Wildlife Crossing"
       style="border-radius: 12px;">
     </iframe>
-    <div style="margin-top: 8px;">
-      <a href="https://open.spotify.com/episode/2RTzSml5l9MvPB18QwPQen?si=670aa234ae7b4b18" target="_blank" rel="noopener" style="color: #007acc; font-weight: bold;">Tell Us What You Know</a>
+      </div>
+      <a href="https://open.spotify.com/episode/2RTzSml5l9MvPB18QwPQen?si=670aa234ae7b4b18" target="_blank" rel="noopener">
+      <div style="color: #1DB954; font-weight: bold;">Listen on Spotify</div>
+    </a>
     </div>
-    <div style="color: grey; font-size: 0.9em;">Four Bruins on the Wallis Annenberg Wildlife Crossing</div>
   </div>
 
 </div>
